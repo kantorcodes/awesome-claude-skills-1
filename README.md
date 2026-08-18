@@ -124,6 +124,7 @@ Skills for working with complex file formats:
 | **[web-asset-generator](https://github.com/alonw0/web-asset-generator)** | Generates web assets like favicons, app icons, and social media images |
 | **[loki-mode](https://github.com/asklokesh/claudeskill-loki-mode)** | Multi-agent autonomous startup system - orchestrates 37 AI agents across 6 swarms to build, deploy, and operate a complete startup from PRD to revenue |
 | **[Trail of Bits Security Skills](https://github.com/trailofbits/skills)** | Security skills for static analysis with CodeQL/Semgrep, variant analysis, code auditing, and vulnerability detection |
+| **[HOL Guard plugin-scanner](https://github.com/hashgraph-online/hol-guard-plugin/tree/main/skills/plugin-scanner)** | Scan Agent Skills, plugins, MCP servers, and agent tooling locally for prompt injection, unsafe commands, secret exposure, and supply-chain risks before installation |
 | **[frontend-slides](https://github.com/zarazhangrui/frontend-slides)** | Create animation-rich HTML presentations — from scratch or by converting PowerPoint files |
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
@@ -213,7 +214,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 ### Getting Started
 
 - [What are Skills?](https://support.claude.com/en/articles/12512176-what-are-skills) - Official support article explaining Claude Skills
-- [Using Skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude) - How to enable and use skills
+- [Using Skills in Claude](https://support.claude.com/en/articles/12512180-using-skills) - How to enable and use skills
 
 ### Documentation
 
@@ -231,7 +232,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 
 ### November 2025
 
-- **Nov 13**: Anthropic publishes [Skills Explained](https://claude.com/blog/skills-explained) - Comprehensive guide covering progressive disclosure architecture, decision matrices for Skills vs Prompts/Subagents/Projects, and best practices
+- **Nov 13**: Anthropic publishes [Skills Explained](https://claude.com/blog/skills-explained) - Comprehensive guide covering progressive disclosure, use cases, and when to use Skills vs other tools
 
 ### October 2025
 
@@ -263,9 +264,9 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 ### Skills vs MCP (Model Context Protocol)
 
 | Feature              | Skills                                        | MCP                               |
-| -------------------- | --------------------------------------------- | --------------------------------- |
-| **Purpose**          | Task-specific expertise and workflows         | External data/API integration     |
-| **Portability**      | Same format everywhere (Claude.ai, Code, API) | Requires server configuration     |
+|----------------------|-----------------------------------------------|-----------------------------------|
+| **Purpose**          | Task-specific expertise and workflows        | External data/API integration     |
+| **Portability**      | Same format everywhere (Claude.ai, Code, API) | Requires server configuration    |
 | **Code Execution**   | Can include executable scripts                | Provides tools/resources          |
 | **Token Efficiency** | 30-50 tokens until loaded                     | Varies by implementation          |
 | **Best For**         | Repeatable tasks, document workflows          | Database access, API integrations |
@@ -275,7 +276,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 #### Skills vs System Prompts
 
 | Feature           | Skills                                              | System Prompts                    |
-| ----------------- | --------------------------------------------------- | --------------------------------- |
+|-------------------|-----------------------------------------------------|-----------------------------------|
 | **Structure**     | Folder with YAML frontmatter, instructions, scripts | Plain text instructions           |
 | **Reusability**   | Version-controlled, shareable, composable           | Copy-paste, conversation-specific |
 | **Loading**       | On-demand (only when relevant)                      | Always in context                 |
@@ -386,7 +387,7 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 
 - Check script dependencies are installed
 - Review error logs for specific issues
-- Test scripts independently outside of Claude
+- Test scripts independently outside Claude
 
 ### Getting Help
 
