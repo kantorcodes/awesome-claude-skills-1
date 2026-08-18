@@ -214,7 +214,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 ### Getting Started
 
 - [What are Skills?](https://support.claude.com/en/articles/12512176-what-are-skills) - Official support article explaining Claude Skills
-- [Using Skills in Claude](https://support.claude.com/en/articles/12512180-using-skills) - How to enable and use skills
+- [Using Skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude) - How to enable and use skills
 
 ### Documentation
 
@@ -232,7 +232,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 
 ### November 2025
 
-- **Nov 13**: Anthropic publishes [Skills Explained](https://claude.com/blog/skills-explained) - Comprehensive guide covering progressive disclosure, use cases, and when to use Skills vs other tools
+- **Nov 13**: Anthropic publishes [Skills Explained](https://claude.com/blog/skills-explained) - Comprehensive guide covering progressive disclosure architecture, decision matrices for Skills vs Prompts/Subagents/Projects, and best practices
 
 ### October 2025
 
@@ -264,9 +264,9 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 ### Skills vs MCP (Model Context Protocol)
 
 | Feature              | Skills                                        | MCP                               |
-|----------------------|-----------------------------------------------|-----------------------------------|
-| **Purpose**          | Task-specific expertise and workflows        | External data/API integration     |
-| **Portability**      | Same format everywhere (Claude.ai, Code, API) | Requires server configuration    |
+| -------------------- | --------------------------------------------- | --------------------------------- |
+| **Purpose**          | Task-specific expertise and workflows         | External data/API integration     |
+| **Portability**      | Same format everywhere (Claude.ai, Code, API) | Requires server configuration     |
 | **Code Execution**   | Can include executable scripts                | Provides tools/resources          |
 | **Token Efficiency** | 30-50 tokens until loaded                     | Varies by implementation          |
 | **Best For**         | Repeatable tasks, document workflows          | Database access, API integrations |
@@ -276,7 +276,7 @@ The easiest way to create a skill is to use the built-in `skill-creator`:
 #### Skills vs System Prompts
 
 | Feature           | Skills                                              | System Prompts                    |
-|-------------------|-----------------------------------------------------|-----------------------------------|
+| ----------------- | --------------------------------------------------- | --------------------------------- |
 | **Structure**     | Folder with YAML frontmatter, instructions, scripts | Plain text instructions           |
 | **Reusability**   | Version-controlled, shareable, composable           | Copy-paste, conversation-specific |
 | **Loading**       | On-demand (only when relevant)                      | Always in context                 |
@@ -387,7 +387,7 @@ _Video tutorials coming soon! Have a good video about Claude Skills? Submit a PR
 
 - Check script dependencies are installed
 - Review error logs for specific issues
-- Test scripts independently outside Claude
+- Test scripts independently outside of Claude
 
 ### Getting Help
 
